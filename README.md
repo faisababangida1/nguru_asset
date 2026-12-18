@@ -1,0 +1,2 @@
+# nguru_asset
+Pic
